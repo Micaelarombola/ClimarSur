@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClimaSur | Servicio Técnico de Aire Acondicionado</title>
+  <meta name="description" content="ClimaSur: instalación, reparación y mantenimiento de aire acondicionado. Hogares y comercios. Zona Sur (Burzaco y alrededores)." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- SPLASH / ENTRADA -->
+<div class="splash" id="splash" aria-hidden="false">
+  <div class="splash__bg" aria-hidden="true"></div>
+
+  <div class="splash__card">
+    <img class="splash__logo" src="assets/logo.jpeg" alt="ClimaSur" />
+    <h1 class="splash__title">ClimaSur</h1>
+    <p class="splash__subtitle">Servicio técnico de aire acondicionado · Zona Sur</p>
+
+    <button class="splash__btn" id="enterBtn">Ingresar</button>
+
+    <div class="splash__hint">Atención rápida por WhatsApp · Lun a Sáb</div>
+  </div>
+</div>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>📍 Burzaco · Hogares y Comercios</span>
+      <a class="topbar__link" href="#" id="topbarWhatsApp">💬 WhatsApp: +54 9 11 6631-0678</a>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="inicio">
+    <div class="container header__inner">
+      <!-- LOGO -->
+      <a class="brand" href="#inicio" aria-label="ClimaSur inicio">
+        <img class="brand__img" src="assets/logo.jpeg" alt="ClimaSur Servicio Técnico" />
+        <span class="brand__text">
+          <span class="brand__name">ClimaSur</span>
+          <span class="brand__tag">Servicio Técnico</span>
+        </span>
+      </a>
+
+      <!-- NAV -->
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#por-que">Por qué</a></li>
+          <li><a href="#como">Cómo trabajamos</a></li>
+          <li><a href="#galeria">Trabajos</a></li>
+          <li><a href="#faq">Preguntas</a></li>
+          <li><a class="btn btn--small" href="#contacto">Pedir presupuesto</a></li>
+        </ul>
+
+        <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div class="menu" id="mobileMenu">
+      <a href="#servicios">Servicios</a>
+      <a href="#por-que">Por qué</a>
+      <a href="#como">Cómo trabajamos</a>
+      <a href="#galeria">Trabajos</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#contacto" class="menu__cta">📲 Pedir presupuesto</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <p class="badge">❄️ Instalación · Reparación · Mantenimiento</p>
+        <h1>Tu aire, al <span class="accent">100%</span> todo el año.</h1>
+        <p class="lead">
+          Servicio técnico especializado para <b>hogares</b> y <b>comercios</b>.
+          Atención rápida por WhatsApp en Zona Sur.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn" href="#" id="ctaWhatsApp">💬 Pedí tu presupuesto</a>
+          <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat">
+            <div class="stat__num">+24h</div>
+            <div class="stat__label">Respuesta rápida</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">✅</div>
+            <div class="stat__label">Instalación profesional</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">🧰</div>
+            <div class="stat__label">Diagnóstico claro</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__card">
+        <div class="card">
+          <h3>¿Tu aire no enfría?</h3>
+          <p>Te asesoramos y coordinamos visita.</p>
+
+          <ul class="checklist">
+            <li>✔️ Mejor rendimiento</li>
+            <li>✔️ Menor consumo</li>
+            <li>✔️ Más duración</li>
+          </ul>
+
+          <a class="btn btn--full" href="#" id="cardWhatsApp">📲 Consultanos</a>
+          <small class="muted">Lun a Sáb · Zona Sur (Burzaco y alrededores)</small>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section__head">
+        <h2>Servicios</h2>
+        <p>Elegí lo que necesitás y te armamos el presupuesto por WhatsApp.</p>
+      </div>
+
+      <div class="grid3">
+        <article class="service">
+          <div class="service__icon">❄️</div>
+          <h3>Instalación</h3>
+          <p>Colocación prolija, nivelación, fijación y puesta a punto.</p>
+          <button class="link" data-service="Instalación">Pedir presupuesto →</button>
+        </article>
+
+        <article class="service">
+          <div class="service__icon">🛠️</div>
+          <h3>Reparación</h3>
+          <p>Diagnóstico y solución. Te explicamos antes de avanzar.</p>
+          <button class="link" data-service="Reparación">Pedir presupuesto →</button>
+        </article>
+
+        <article class="service">
+          <div class="service__icon">🧼</div>
+          <h3>Mantenimiento</h3>
+          <p>Limpieza y control para que rinda al 100% y evite fallas.</p>
+          <button class="link" data-service="Mantenimiento">Pedir presupuesto →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ -->
+  <section class="section section--alt" id="por-que">
+    <div class="container">
+      <div class="section__head">
+        <h2>¿Por qué ClimaSur?</h2>
+        <p>Confianza, prolijidad y atención rápida.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="feature">
+          <h3>✅ Prolijidad</h3>
+          <p>Trabajo limpio y terminación cuidada.</p>
+        </div>
+        <div class="feature">
+          <h3>⚡ Rapidez</h3>
+          <p>Coordinación ágil y respuesta por WhatsApp.</p>
+        </div>
+        <div class="feature">
+          <h3>🧾 Presupuesto claro</h3>
+          <p>Te explicamos la solución antes de hacer el trabajo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO TRABAJAMOS -->
+  <section class="section" id="como">
+    <div class="container">
+      <div class="section__head">
+        <h2>Cómo trabajamos</h2>
+        <p>Simple, rápido y sin vueltas.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step__num">1</div>
+          <h3>Nos escribís</h3>
+          <p>Contanos el servicio y la zona.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">2</div>
+          <h3>Coordinamos</h3>
+          <p>Definimos día/horario y confirmamos.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">3</div>
+          <h3>Trabajo listo</h3>
+          <p>Instalación o reparación con terminación prolija.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section section--alt" id="galeria">
+    <div class="container">
+      <div class="section__head">
+        <h2>Trabajos</h2>
+        <p>Mostrá trabajos reales (se ven completas, no se cortan).</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="gal__item"><img src="assets/1.png" alt="Instalación 1" /></figure>
+        <figure class="gal__item"><img src="assets/2.png" alt="Instalación 2" /></figure>
+        <figure class="gal__item"><img src="assets/3.png" alt="Mantenimiento" /></figure>
+        <figure class="gal__item"><img src="assets/4.png" alt="Reparación" /></figure>
+        <figure class="gal__item"><img src="assets/5.png" alt="Antes y Después" /></figure>
+        <figure class="gal__item"><img src="assets/6.png" alt="Trabajo final" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <div class="section__head">
+        <h2>Opiniones</h2>
+        <p>Reemplazalas por testimonios reales cuando tengas.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="quote">
+          <p>“Me instalaron el aire rápido y quedó súper prolijo. Recomiendo.”</p>
+          <span>— Cliente Zona Sur</span>
+        </div>
+        <div class="quote">
+          <p>“El aire no enfriaba, vinieron y lo dejaron perfecto. Excelente atención.”</p>
+          <span>— Cliente Hogar</span>
+        </div>
+        <div class="quote">
+          <p>“Hicimos mantenimiento en el local y mejoró muchísimo el rendimiento.”</p>
+          <span>— Cliente Comercio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONAS -->
+  <section class="section section--alt" id="zonas">
+    <div class="container">
+      <div class="section__head">
+        <h2>Zonas de cobertura</h2>
+        <p>Agregá o sacá según donde trabajes.</p>
+      </div>
+
+      <div class="tags">
+        <span class="tag">Burzaco</span>
+        <span class="tag">Adrogué</span>
+        <span class="tag">Lomas de Zamora</span>
+        <span class="tag">Banfield</span>
+        <span class="tag">Temperley</span>
+        <span class="tag">Claypole</span>
+        <span class="tag">Longchamps</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section__head">
+        <h2>Preguntas frecuentes</h2>
+        <p>Las más típicas antes de contratar.</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>¿Cuánto tarda una instalación?</summary>
+          <p>Depende del equipo y del lugar. Normalmente se coordina en el día y se deja funcionando.</p>
+        </details>
+        <details>
+          <summary>¿Trabajan en hogares y comercios?</summary>
+          <p>Sí. Hacemos trabajos en casas, departamentos, locales y oficinas.</p>
+        </details>
+        <details>
+          <summary>¿Conviene hacer mantenimiento?</summary>
+          <p>Sí, mejora rendimiento, baja consumo y evita fallas.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section section--alt" id="contacto">
+    <div class="container">
+      <div class="section__head">
+        <h2>Pedí tu presupuesto</h2>
+        <p>Completá y se abre WhatsApp con el mensaje listo.</p>
+      </div>
+
+      <div class="contact">
+        <div class="contact__info">
+          <div class="infoCard">
+            <h3>📲 Atención rápida</h3>
+            <p>Contanos zona y qué necesitás. Te respondemos por WhatsApp.</p>
+
+            <div class="infoMini">
+              <div class="mini">
+                <div class="mini__t">📍 Zona</div>
+                <div class="mini__v">Burzaco y alrededores</div>
+              </div>
+              <div class="mini">
+                <div class="mini__t">🧰 Servicios</div>
+                <div class="mini__v">Instalación · Reparación · Mantenimiento</div>
+              </div>
+            </div>
+
+            <a class="btn btn--ghost btn--full" href="#" id="contactWhatsApp">💬 Hablar por WhatsApp</a>
+          </div>
+        </div>
+
+        <form class="form" id="form">
+          <div class="form__row">
+            <label>
+              Nombre
+              <input type="text" name="name" placeholder="Tu nombre" required />
+            </label>
+            <label>
+              Zona
+              <input type="text" name="zone" placeholder="Ej: Burzaco / Adrogué..." required />
+            </label>
+          </div>
+
+          <div class="form__row">
+            <label>
+              Servicio
+              <select name="service" required>
+                <option value="" selected disabled>Elegí una opción</option>
+                <option>Instalación</option>
+                <option>Reparación</option>
+                <option>Mantenimiento</option>
+              </select>
+            </label>
+            <label>
+              Tipo de equipo (opcional)
+              <input type="text" name="equipment" placeholder="Ej: Split / Inverter / Marca" />
+            </label>
+          </div>
+
+          <label>
+            Detalle
+            <textarea name="detail" rows="4" placeholder="Contanos qué pasa (no enfría, pierde agua, ruido, etc.)" required></textarea>
+          </label>
+
+          <button class="btn btn--full" type="submit">Enviar por WhatsApp</button>
+          <p class="muted">Se abre WhatsApp con el mensaje armado.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.jpeg" alt="ClimaSur" />
+        <div>
+          <div class="footer__title">ClimaSur</div>
+          <small>Servicio técnico de aire acondicionado · Zona Sur</small>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOAT BUTTONS -->
+  <a class="wafloat" href="#" id="waFloat" aria-label="WhatsApp ClimaSur">💬</a>
+
+  <!-- CHAT WIDGET -->
+  <button class="chatfab" id="chatFab" aria-label="Abrir chat">💬</button>
+
+  <div class="chat" id="chatWidget" aria-hidden="true">
+    <div class="chat__head">
+      <div>
+        <strong>ClimaSur</strong>
+        <div class="chat__sub">Asistente rápido</div>
+      </div>
+      <button class="chat__close" id="chatClose" aria-label="Cerrar chat">✕</button>
+    </div>
+
+    <div class="chat__body" id="chatBody"></div>
+
+    <div class="chat__chips" id="chatChips"></div>
+
+    <form class="chat__form" id="chatForm">
+      <input class="chat__input" id="chatInput" type="text" placeholder="Escribí tu pregunta..." autocomplete="off" />
+      <button class="chat__send" type="submit">Enviar</button>
+    </form>
+
+    <div class="chat__foot">
+      <button class="chat__wa" id="chatToWA" type="button">Pasar a WhatsApp</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
